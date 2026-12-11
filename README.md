@@ -9,6 +9,10 @@ We compare it against a standard TFT trained jointly and fine-tuned per series
 at test time, across three datasets (Electricity, Favorita, M5), for K = 0 to 3
 shots (Favorita, M5) or K = 0 to 7 (Electricity).
 
+## Authors
+
+Wannes Janssens, Matthias Bogaert and Dirk Van den Poel (Ghent University, FlandersMake@UGent–corelab CVAMO)
+
 ## Setup
 
 ```
